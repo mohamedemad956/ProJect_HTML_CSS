@@ -1,0 +1,229 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+#Creating-post {
+    background-color: #faeee2;
+    height: 450px;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+#Creating-post h1 {
+    margin-top: 30px;
+
+}
+
+#Creating-post span {
+    color: blueviolet;
+
+}
+
+#Creating-post button {
+
+    border-radius: 20px;
+    width: 200px;
+    height: 50px;
+    margin-left: 15px;
+    margin-top: 30px;
+    background-color: #ffcc69;
+    color: blueviolet;
+    font-weight: bold;
+
+}
+
+#rating {
+    background-color: #7651dc;
+    text-align: center;
+    margin-left: 30px;
+    color: white;
+    height: 220px;
+    margin-top: 30px;
+    border-radius: 10px;
+    padding: 15px;
+
+}
+
+#rating span {
+    color: gold;
+}
+
+#rating h3 {
+    color: gold;
+}
+
+#schedule {
+
+    background-color: #dcd1fc;
+    text-align: center;
+    margin-left: 70px;
+    border-radius: 10px;
+    padding-top: 35px;
+    margin-top: 30px;
+    height: 600px;
+
+
+
+}
+
+#schedule div {
+    background-color: white;
+
+
+    border-radius: 20px;
+
+}
+
+#schedule div h3 {
+    font-size: 19px;
+    font-weight: bold;
+    padding-top: 20px;
+    display: flex;
+    padding-left: 12px;
+    color: rgb(16, 16, 103);
+
+
+}
+
+#schedule div hr {
+    width: 170px;
+
+}
+
+#schedule div ul {
+    padding-left: 0px;
+
+
+}
+
+#schedule div ul button {
+    border: none;
+    border-radius: 15px;
+    width: 60px;
+    background-color: white;
+
+
+}
+
+#schedule div h6 {
+    margin-top: 17px;
+    background-color: #dafee8;
+    width: 120px;
+    border-radius: 10px;
+    position: relative;
+    left: 69px;
+    color: green;
+    height: 30px;
+    padding-top: 5px;
+
+}
+
+#Content-ai {
+    background-color: #ffcc69;
+    position: relative;
+    top: -100px;
+    right: 15px;
+    border-radius: 10px;
+    padding-top: 25px;
+    height: 500px;
+
+
+
+}
+
+#Content-ai img {
+    margin-top: 40px;
+
+}
+
+#manage {
+    position: relative;
+    top: -360px;
+    background-color: teal;
+    border-radius: 10px;
+    height: 300px;
+    padding-top: 100px;
+    width: 200px;
+    margin-left: 20px;
+}
+
+#manage h1 {
+    font-size: 27px;
+
+
+}
+
+#maintain {
+    position: relative;
+    top: -360px;
+    background-color: rgb(194, 156, 54);
+    border-radius: 10px;
+    height: 300px;
+    padding-top: 10px;
+    width: 200px;
+    margin-left: 20px;
+
+}
+
+#maintain h1 {
+    font-size: 27px;
+
+
+}
+
+#maintain img {
+    width: 160px;
+    margin-top: 32px;
+
+}
+
+
+#growth {
+    position: relative;
+    left: 110px;
+    background-color: rgba(187, 212, 212, 0.323);
+    border-radius: 10px;
+    bottom: 530px;
+    width: 300px;
+    text-align: center;
+    height: 200px;
+    padding-top: 15px;
+    margin-left: 10px;
+}
+
+#growth img {
+    width: 150px;
+    margin-top: 15px;
+
+}
+
+#growth p {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+#followers {
+    background-color: #7651dc;
+    text-align: center;
+    color: white;
+    border-radius: 10px;
+    padding: 15px;
+    position: relative;
+    left: 180px;
+    bottom: 460px;
+    
+}
+#followers img{
+    position: relative;
+    right: 160px;
+    width:200px;
+    top: 35px;
+}
+#followers h2{
+    position: relative;
+    left: 90px;
+    bottom:100px
+    ;
+    font-size: 36px;
+}
